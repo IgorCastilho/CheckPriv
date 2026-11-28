@@ -342,8 +342,8 @@ const analisarDocumentoHTMLdoSEI = (documentoOrigem) => {
                 <br><br>
                 <strong>⚖️ Fundamento legal:</strong><br>
                 <div style="text-align: justify;">
-                Artigo 31 da LAI (Lei nº 12.527/2011), combinado com o Artigo 12 da LGPD (Lei nº 13.709/2018).<br>
-                Este artigo determina que <strong>informações pessoais, mesmo em documentos públicos, só podem ser divulgadas sem restrição se os dados que identificam a pessoa forem removidos ou ocultados (anonimizados).</strong></div>`
+                Art. 7º, § 2º, e Art. 31 da LAI (Lei nº 12.527/2011), combinados com o Art. 6º, III, da LGPD (Lei nº 13.709/2018).<br>
+                A LAI garante o acesso à parte pública de um documento, com a <strong>ocultação das informações pessoais</strong>, que devem ser protegidas (LGPD).</div>`
             );
         } else {
             atualizarUI(
